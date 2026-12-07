@@ -4118,5 +4118,12 @@
     "denominator": 13,
     "rate": 7.69,
     "lockedSeatUsers": 16
+  },
+  {
+    "date": "2026-12-06",
+    "numerator": 1,
+    "denominator": 13,
+    "rate": 7.69,
+    "lockedSeatUsers": 16
   }
 ]
