@@ -4156,9 +4156,9 @@
   },
   {
     "date": "2026-12-12",
-    "numerator": 0,
+    "numerator": 2,
     "denominator": 12,
-    "rate": 0,
+    "rate": 16.67,
     "lockedSeatUsers": 14
   }
 ]
