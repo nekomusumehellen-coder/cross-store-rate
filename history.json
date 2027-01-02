@@ -4286,5 +4286,12 @@
     "denominator": 7,
     "rate": 28.57,
     "lockedSeatUsers": 7
+  },
+  {
+    "date": "2027-01-01",
+    "numerator": 0,
+    "denominator": 7,
+    "rate": 0,
+    "lockedSeatUsers": 7
   }
 ]
